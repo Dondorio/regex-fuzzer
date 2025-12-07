@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "moduleResolution": "node",
+    // Only add this line if you are already using the "types" property
+    // If "types" is not present, TypeScript finds @types/node automatically
+    "types": ["node"]
+  }
+}
